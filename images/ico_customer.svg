@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_4" data-name="Layer 4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #407f00;
+        opacity: .5;
+        stroke-width: 0px;
+      }
+
+      .cls-2, .cls-3 {
+        stroke-miterlimit: 10;
+      }
+
+      .cls-2, .cls-3, .cls-4 {
+        fill: none;
+        stroke: #fff;
+        stroke-width: 1.76px;
+      }
+
+      .cls-2, .cls-4 {
+        stroke-linecap: round;
+      }
+
+      .cls-4 {
+        stroke-linejoin: round;
+      }
+    </style>
+  </defs>
+  <circle class="cls-1" cx="50" cy="50" r="50"/>
+  <g>
+    <rect class="cls-3" x="17.6" y="37.39" width="19.43" height="13.44" rx="2.03" ry="2.03" transform="translate(-24.48 47.09) rotate(-61.53)"/>
+    <rect class="cls-3" x="62.97" y="37.88" width="19.43" height="13.44" rx="2.03" ry="2.03" transform="translate(68.14 129.75) rotate(-118.47)"/>
+    <path class="cls-2" d="M37.4,38.77s2.11-2.45,8.11-1.83c4.77.49,10.98,3.11,13.33,4.17.69.31,1.06,1.08.86,1.82-.31,1.15-1.37,2.57-4.74,2.29-4-.33-5.39-1.89-5.84-1.89s-1.95,7.61-12.34,5.84"/>
+    <path class="cls-4" d="M70.61,55.36s-10.84,9.23-11.45,9.45-11.95,5.39-12.84,5.78-2.85.69-3.5-.67c-.03-.06-.05-.13-.07-.2-.33-1.18.27-2.43,1.35-3l7.27-3.86"/>
+    <path class="cls-4" d="M44.11,66.72s-2.63,1.32-3.86,1.76-2.56.33-3.11-.94.61-2.72,1.45-3.17,11.28-5.84,11.28-5.84"/>
+    <path class="cls-4" d="M39.12,64.09s-2.46,1.45-3.37,1.62-1.89-.06-2.39-1.11.03-2.53,1.33-3.2c1.39-.71,11.34-5.81,11.34-5.81"/>
+    <path class="cls-4" d="M37,60.22s-3.49,1.36-4.25-.74c-.4-1.13.48-2.23.93-2.46.94-.46,7.71-4.04,7.71-4.04"/>
+    <line class="cls-4" x1="29.3" y1="54.42" x2="32.65" y2="56.75"/>
+    <line class="cls-2" x1="62.55" y1="40.34" x2="59.97" y2="41.59"/>
+  </g>
+</svg>

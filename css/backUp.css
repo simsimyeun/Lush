@@ -1,0 +1,1281 @@
+/* Module */
+
+:root{
+    --GS01: #fffbf7;
+    --GS02: #E6E6E6;
+    --GS03: #CCC9C6;
+    --GS04: #B3B0AE;
+    --GS05: #999794;
+    --GS06: #807E7C;
+    --GS07: #666463;
+    --GS08: #4D4B4A;
+    --GS09: #333231;
+    --GS10: #1a1919;
+
+    --GnS01: #80FF00;
+    --GnS02: #73E500;
+    --GnS03: #66CC00;
+    --GnS04: #59B200;
+    --GnS05: #4D9900;
+    --GnS06: #407f00;
+    --GnS07: #336600;
+    --GnS08: #264D00;
+    --GnS09: #1A3300;
+    --GnS10: #0D1A00;
+
+    --BS01: #0095FF;
+    --BS02: #0086E5;
+    --BS03: #0077CC;
+    --BS04: #0068B2;
+    --BS05: #005999;
+    --BS06: #004A80;
+    --BS07: #003C66;
+    --BS08: #002D4D;
+    --BS09: #001E33;
+    --BS10: #000F1A;
+
+    --OS01: #FEBE00;
+    --OS02: #E5AC00;
+    --OS03: #CC9900;
+    --OS04: #B28600;
+    --OS05: #997300;
+    --OS06: #806000;
+    --OS07: #664D00;
+    --OS08: #4D3A00;
+    --OS09: #332600;
+    --OS10: #1A1300;
+
+    --RS01: #FF0080;
+    --RS02: #E50073;
+    --RS03: #CC0066;
+    --RS04: #B2005A;
+    --RS05: #99004D;
+    --RS06: #800040;
+    --RS07: #660034;
+    --RS08: #4D0027;
+    --RS09: #33001A;
+    --RS10: #1A000D;
+
+    --sp01:1vh;
+    --sp1:1.5vh;
+    --sp02:2vh;
+    --sp03:3vh;
+    --sp04:4vh;
+    --sp05:5vh;
+    --sp07:7vh;
+    --sp08:8vh;
+    --sp18:18vh;
+    --sp20:20vh;
+
+    --vh: 100%;
+}
+[class^='pop']{font-family: 'Poppins';}
+[class^='lH']{font-family: "Lush Handwritten WLat Bold";}
+[class*='Bd']{font-weight: 700;}
+[class*='Sb']{font-weight: 600;}
+[class*='Mm']{font-weight: 500;}
+[class*='Rr']{font-weight: 400;}
+[class*='Lt']{font-weight: 300;}
+
+/* [class*='']{font-size: ;} */
+
+ol,ul{list-style: none;}
+
+
+@media screen and (max-width: 767px){
+    .learnBtn::before{
+        content: ''; display: block; width: 55px; height: 55px;
+        border-radius: 100px; position: absolute; top: -18px; left: 0;
+        transition: all 0.3s ease-in;
+    }
+    .learnBtn{
+        display: block; margin-left: auto;
+        font-size: clamp(16px, 1.5vh, 20px); position: relative; max-width: 150px;
+    }
+    .learnBtn span{padding-left: 35px;}
+}
+
+@media screen and (min-width: 768px) and (max-width: 1279px){
+    .learnBtn::before{
+        content: ''; display: block; width: 70px; height: 70px;
+        border-radius: 100px; position: absolute; top: -19px; left: 0;
+        transition: all 0.3s ease-in;
+    }
+    .learnBtn{font-size: clamp(18px, 2vh, 28px); position: relative; max-width: 260px;}
+    .learnBtn span{padding-left: 40px;}
+}
+
+@media screen and (min-width: 1280px){
+    .learnBtn::before{
+    content: ''; display: block; width: 80px; height: 80px;
+    border-radius: 100px; position: absolute; top: -25px; left: 0;
+    transition: all 0.3s ease-in;
+    }
+    .learnBtn::after{
+        content: ''; display: block; width: 10px; height: 20px; 
+        position: absolute; top: 7px; right: -25px; opacity: 0;
+        transition: all 0.3s ease-in;
+    }
+    .learnBtn:hover::before{left: 85%;}
+    .learnBtn:hover::after{opacity: 1;}
+    .learnBtn{font-size: clamp(22px, 2.2vh, 28px); position: relative; max-width: 260px;}
+    .learnBtn span{padding-left: 50px;}
+}
+
+/* Module Fin */
+
+
+/* global */
+
+html, body{margin: 0; padding: 0; overflow: hidden; height: 100%;}
+html{scroll-behavior: smooth;}
+body{position: relative;}
+a{text-decoration: none;}
+
+.mui{background: transparent; border: none;}
+aside{position: fixed; z-index: 99; right: 1.5%; top: 40vh; color: var(--GS01); font-size: clamp(16px, 1.5vh, 20px);}
+aside li:not(:last-of-type).active{
+    width: 25px; height: 25px; background-color: transparent; border: 3px solid var(--GS01);
+}
+aside li:not(:last-of-type){
+    width: 13px; height: 13px; border-radius: 25px; background-color: var(--GS01); opacity: 0.8;
+    margin: 0 auto 20px; box-shadow: 3px 3px 5px 1px rgba(26, 25, 25, 0.5);
+    transition: all 0.3s ease-out;
+}
+aside li a{display: block; color: inherit; text-align: center;}
+aside li:not(:last-of-type) a{text-indent: -9999px;}
+aside li:last-of-type:hover a{text-decoration: underline;}
+
+body.darkMode,
+body.darkMode nav a,
+body.darkMode aside a{color: var(--GS09);}
+
+body.darkMode .fBtn{
+    color: var(--GS09);
+    background: url('../images/ico_upwardBK.svg') right center / contain no-repeat;
+}
+
+body.darkMode aside li:not(:last-of-type).active,
+body.darkMode aside li:not(:last-of-type):hover:not(.active){
+    width: 25px; height: 25px; background-color: transparent; border: 3px solid var(--GS09);
+}
+body.darkMode nav a::before,
+body.darkMode aside li:not(:last-of-type){background-color: var(--GS09);}
+
+body.darkMode h1 a{
+    display: block; line-height: 4.7vh; text-indent: -9999px;
+    background: url('../images/logo_BK.svg') center / 95% no-repeat;
+}
+
+@media screen and (max-width: 767px){
+
+    header,
+    header div,
+    header nav a::before,
+    footer,
+    footer ul:first-child,
+    footer ul:nth-child(2){width: 100%;}
+    
+    header{box-sizing: border-box;}
+    
+    header,
+    .fBtn{position: fixed;}
+
+    header nav a::before,
+    footer ul:nth-child(2) li:last-child a::after,
+    .fClose{position: absolute;}
+
+    header nav a,
+    footer,
+    footer ul:nth-child(2) li:last-child a{position: relative;}
+
+    header h1 a,
+    header nav a,
+    .mui > span{display: block;}
+    
+    header h1 a,
+    footer ul:first-child li:not(:first-of-type),
+    .fClose{text-indent: -9999px;}
+
+    header nav,
+    footer ul:last-of-type{line-height: 1.5;}
+
+    header nav a::before,
+    footer ul:nth-child(2) li:last-child a::after{content: ''; display: block;}
+
+    header nav a,
+    input[type="button"]{color: var(--GS01);}
+
+    header{padding: 4vh 3% 3vh; z-index: 100;}
+    header div{display: flex; align-items: flex-start; justify-content: space-between;}
+    header h1{width: min(35%, 130px);}
+    header h1 a{
+        line-height: 4.9vh; background: url('../images/logo_WH.svg') center / 95% no-repeat;
+    }
+    header nav{
+        font-size: clamp(18px, 2vh, 28px); margin-left: auto; text-align: right;
+        transform: translateX(150%); transform-origin: right; opacity: 0;
+        animation-fill-mode: forwards;
+        animation-duration: 0.5s;
+        animation-timing-function: ease-in-out;
+        animation-name: slideOut;
+    }
+    header nav.active{animation-name: slideIn;}
+    @keyframes slideIn{
+      0%{transform: translateX(150%); opacity: 0;}
+      60%{opacity: 0;}
+      100%{transform: translateX(0); opacity: 1;}
+    }
+    @keyframes slideOut{
+      0%{transform: translateX(0); opacity: 1;}
+      40%{opacity: 0;}
+      100%{transform: translateX(150%); opacity: 0;}
+    }
+    header nav ul{display: flex; align-items: flex-end; flex-direction: column;}
+    header nav ul li:not(:last-of-type){margin-bottom: calc(100/1720*100%);}
+    header nav a.active::before,
+    header nav a:hover::before{transform: scaleX(1);}
+    header nav a::before{
+        left: 0px; bottom: -2px; z-index: 1; height: 2px; background-color: var(--GS01);
+        transform: scaleX(0); transform-origin: left; transition: transform 0.3s ease-in-out;
+    }
+    .mui{margin-left: 2%;}
+    .mui > span{width: 30px; height: 2px; background-color: var(--GS01); transition: all 0.3s ease-in-out;}
+    .mui > span:not(:last-of-type){margin-bottom: 6px;}
+    .mui.active > span:first-of-type{transform: rotate(45deg); transform-origin: 13.5% center;}
+    .mui.active > span:nth-of-type(2){transform: scaleX(0); transform-origin: center;}
+    .mui.active > span:last-of-type{transform: rotate(-45deg); transform-origin: 13.5% center;}
+
+    body.darkMode .mui > span{background-color: var(--GS09);}
+
+    input[type="button"]{
+        font-size: clamp(16px, 1.5vh, 20px); border: none;
+    }
+    .fBtn{
+        z-index: 100; right: 1%; bottom: 3vh; padding-right: 35px;
+        background: url('../images/ico_upward.svg') right center / contain no-repeat;
+        opacity: 1; transition: all 0.3s ease-in-out;
+    }
+    .fBtn.active{opacity: 0;}
+    footer{
+        width: 100%; color: var(--GS01); position: fixed; z-index: 100; bottom: 0;
+        padding: 40vh 3% 1vh; box-sizing: border-box;
+        background-image: linear-gradient(to top,rgba(26, 25, 25, 0.9) 0%, rgba(26, 25, 25, 0.7) 70%, transparent 100%);
+        transition: all 0.5s ease-in-out; bottom: -100vh; opacity: 0;
+    }
+    footer.active{opacity: 1; bottom: 0;}
+    footer div{display: flex; align-items: flex-start; flex-wrap: wrap;}
+    footer div > *:not(:nth-child(4), :last-child){margin-bottom: 3.5vh;}
+    footer a{color: inherit;}
+    footer ul:first-child a{display: block; line-height: max(3vh, 23px);}
+    footer ul:first-child li:nth-of-type(2) a{max-width: 135px; background: url('../images/ico_appstore.png') left center / 75% no-repeat;}
+    footer ul:first-child li:last-of-type a{max-width: 150px; background: url('../images/ico_googleplay.png') left center / 75% no-repeat;}
+    footer ul:first-child li:not(:last-of-type){margin-bottom: max(0.7vh, 10px);}
+
+    footer ul:first-child li:first-of-type,
+    footer ul:nth-child(2) li:nth-child(1){font-size: clamp(16px, 1.5vh, 20px); margin-bottom: max(0.7vh, 10px);}
+
+    footer ul:nth-child(2) li:not(:nth-child(1), :nth-child(4)){font-size: clamp(16px, 1.5vh, 20px); margin-bottom: 1vh;}
+    footer ul:nth-child(2) li:nth-child(4){font-size: clamp(14px, 1.3vh, 18px);}
+    footer ul:nth-child(2) li:last-child a::after{
+        width: 15px; height: 15px; top: 1px; right: -25px;
+        background: url('../images/ico_talk.png') center / 100% no-repeat;
+    }
+
+    footer p:nth-child(3){font-size: 1.3vh; line-height: 2; width: 90%;}
+    footer ul:last-of-type{font-size: 1.5vh;}
+    footer ul:last-of-type li:not(:last-child){margin-bottom: 1.5vh;}
+    .fClose{
+        right: -1%; bottom: 58.5vh; width: 30px; height: 30px;
+        background: url('../images/ico_close.svg') left center / 100% no-repeat;
+    }
+}
+
+@media screen and (min-width: 768px) and (max-width: 1279px){
+
+    header,
+    header div,
+    header nav a::before,
+    footer,
+    footer div{width: 100%;}
+
+    header,
+    footer{box-sizing: border-box;}
+
+    header,
+    .fBtn,
+    footer{position: fixed;}
+
+    header h1 a,
+    header nav a,
+    .mui > span,
+    footer ul:first-child a{display: block;}
+    
+    header h1 a,
+    footer ul:first-child li:not(:first-of-type),
+    .fClose{text-indent: -9999px;}
+
+    header nav,
+    footer ul:first-child a,
+    footer ul:last-of-type{line-height: 1.5;}
+
+    header nav a::before,
+    footer ul:nth-child(2) li:last-child a::after{content: ''; display: block;}
+
+    header nav a::before,
+    footer ul:nth-child(2) li:last-child a::after,
+    .fClose{position: absolute}
+
+    header nav a,
+    footer div,
+    footer ul:nth-child(2) li:last-child a{position: relative;}
+
+    header nav a,
+    input[type="button"],
+    footer{color: var(--GS01);}
+
+    header{padding: 4vh 3% 3vh; z-index: 100;}
+    header div{display: flex; align-items: flex-start; justify-content: space-between;}
+    header h1{width: min(20%, 150px);}
+    header h1 a{
+        line-height: 4.9vh; background: url('../images/logo_WH.svg') center / 95% no-repeat;
+    }
+    header nav{
+        font-size: clamp(18px, 2vh, 28px); margin-left: auto; 
+        transform: translateX(150%); transform-origin: right; opacity: 0;
+        animation-fill-mode: forwards;
+        animation-duration: 0.5s;
+        animation-timing-function: ease-in-out;
+        animation-name: slideOut;
+    }
+    header nav.active{animation-name: slideIn;}
+    @keyframes slideIn{
+      0%{transform: translateX(150%); opacity: 0;}
+      60%{opacity: 0;}
+      100%{transform: translateX(0); opacity: 1;}
+    }
+    @keyframes slideOut{
+      0%{transform: translateX(0); opacity: 1;}
+      40%{opacity: 0;}
+      100%{transform: translateX(150%); opacity: 0;}
+    }
+    header nav ul{display: flex; align-items: flex-end; flex-direction: column;}
+    header nav ul li:not(:last-of-type){margin-bottom: calc(100/1720*100%);}
+    header nav a.active::before,
+    header nav a:hover::before{transform: scaleX(1);}
+    header nav a::before{
+        left: 0px; bottom: -2px; z-index: 1; height: 2px; background-color: var(--GS01);
+        transform: scaleX(0); transform-origin: left; transition: transform 0.3s ease-in-out;
+    }
+    .mui{margin-left: 2%;}
+    .mui > span{width: 30px; height: 2px; background-color: var(--GS01); transition: all 0.3s ease-in-out;}
+    .mui > span:not(:last-of-type){margin-bottom: 6px;}
+    .mui.active > span:first-of-type{transform: rotate(45deg); transform-origin: 13.5% center;}
+    .mui.active > span:nth-of-type(2){transform: scaleX(0); transform-origin: center;}
+    .mui.active > span:last-of-type{transform: rotate(-45deg); transform-origin: 13.5% center;}
+
+    body.darkMode .mui > span{background-color: var(--GS09);}
+
+    input[type="button"]{font-size: clamp(18px, 2vh, 28px); border: none;}
+    .fBtn{
+        z-index: 100; right: 1%; bottom: 3vh; padding-right: 35px;
+        background: url('../images/ico_upward.svg') right center / contain no-repeat;
+        opacity: 1; transition: all 0.3s ease-in-out;
+    }
+    .fBtn.active{opacity: 0;}
+    footer{
+        z-index: 100; bottom: 0; padding: 40vh 3% 1vh;
+        background-image: linear-gradient(to top,rgba(26, 25, 25, 0.9) 0%, rgba(26, 25, 25, 0.7) 70%, transparent 100%);
+        transition: all 0.5s ease-in-out; bottom: -100vh; opacity: 0;
+    }
+    footer.active{opacity: 1; bottom: 0;}
+    footer div{display: flex; align-items: flex-start; flex-wrap: wrap;}
+    footer div > *:not(:nth-child(4), :last-child){margin-bottom: 3.5vh;}
+    footer a{color: inherit;}
+    footer ul:first-child{width: 50%;}
+    footer ul:first-child li:nth-of-type(2) a{max-width: 135px; background: url('../images/ico_appstore.png') left center / 75% no-repeat;}
+    footer ul:first-child li:last-of-type a{max-width: 150px; background: url('../images/ico_googleplay.png') left center / 75% no-repeat;}
+    footer ul:first-child li:not(:last-of-type){margin-bottom: max(0.7vh, 10px);}
+
+    footer ul:first-child li:first-of-type,
+    footer ul:nth-child(2) li:nth-child(1){font-size: clamp(18px, 2vh, 28px); margin-bottom: max(0.7vh, 10px);}
+
+    footer ul:nth-child(2){width: 50%;}
+    footer ul:nth-child(2) li:not(:nth-child(1), :nth-child(4)){font-size: clamp(16px, 1.5vh, 20px); margin-bottom: 1vh;}
+    footer ul:nth-child(2) li:nth-child(4){font-size: clamp(16px, 1.5vh, 20px);}
+    footer ul:nth-child(2) li:last-child a::after{
+        width: 20px; height: 20px; top: 2px; right: -28px;
+        background: url('../images/ico_talk.png') center / 100% no-repeat;
+    }
+
+    footer p:nth-child(3){font-size: clamp(12px, 1.3vh, 18px); line-height: 2; width: 90%;}
+    footer ul:last-of-type{font-size: clamp(14px, 1.3vh, 18px);}
+    footer ul:last-of-type li:not(:last-child){margin-bottom: 1.5vh;}
+    .fClose{
+        right: -1%; bottom: 36.5vh; width: 30px; height: 30px;
+        background: url('../images/ico_close.svg') left center / 100% no-repeat;
+    }
+}
+
+@media screen and (min-width: 1280px){
+    
+    header,
+    header div,
+    header nav a::before,
+    footer,
+    footer div{width: 100%;}
+
+    header,
+    footer{box-sizing: border-box;}
+    
+    header,
+    .fBtn,
+    footer{position: fixed;}
+
+    header nav a,
+    footer div,
+    footer ul:nth-child(2) li:last-child a{position: relative;}
+
+    header nav a::before,
+    footer ul:nth-child(2) li:last-child a::after,
+    .fClose{position: absolute;}
+
+    header h1 a,
+    header nav a,
+    footer ul:first-child a{display: block;}
+
+    footer ul:nth-child(2) li:last-child a::after,
+    header nav a::before{content: ''; display: block;}
+
+    header h1 a,
+    footer ul:first-child li:not(:first-of-type),
+    .fClose{text-indent: -9999px;}
+
+    header nav a,
+    input[type="button"],
+    footer{color: var(--GS01);}
+
+    header nav,
+    input[type="button"],
+    footer ul:first-child a,
+    footer ul:last-of-type{line-height: 1.5;}
+    
+
+    aside li:not(:last-of-type):hover:not(.active){
+        width: 25px; height: 25px; background-color: transparent; border: 3px solid var(--GS01);
+    }   
+
+    header div,
+    footer div{margin: 0 auto; max-width: 1720px;}
+
+    header{padding: 4vh 3% 3vh; z-index: 100;}
+    header div{display: flex; align-items: center;}
+    header h1{width: min(20%, 150px);}
+    header h1 a{
+        line-height: 4.7vh; background: url('../images/logo_WH.svg') center / 95% no-repeat;
+    }
+    header nav{
+        width: max(80%, 850px); margin-left: auto; transition: all 0.3s ease-in-out; 
+        font-size: clamp(18px, 2vh, 28px);
+    }
+    header nav ul{display: flex; justify-content: flex-end;}
+    header nav ul li:not(:first-of-type){margin-left: calc(100/1720*100%);}
+    header nav a.active::before,
+    header nav a:hover::before{transform: scaleX(1);}
+    header nav a::before{
+        left: 0px; bottom: -2px; z-index: 1; height: 2px; background-color: var(--GS01);
+        transform: scaleX(0); transform-origin: left; transition: transform 0.3s ease-in-out;
+    }
+    header nav a{padding: 0 0 5px;}
+    .mui{display: none;}
+
+    input[type="button"]{font-size: clamp(18px, 2vh, 28px); border: none;}
+    .fBtn.active{opacity: 0;}
+    .fBtn{
+        z-index: 100; right: 1%; bottom: 3vh; padding-right: 35px;
+        background: url('../images/ico_upward.svg') right center / contain no-repeat;
+        opacity: 1; transition: all 0.3s ease-in-out;
+    }
+    footer{
+        z-index: 100; bottom: 0; padding: 2vh 3% 1vh;
+        background-image: linear-gradient(to top, rgba(26, 25, 25, 0.8), transparent);
+        transition: all 0.5s ease-in-out; bottom: -100vh; opacity: 0;
+    }
+    footer.active{opacity: 1; bottom: 0;}
+    footer div{
+        display: flex; align-items: center; justify-content: flex-end;
+    }
+    footer div > *:not(:first-child){margin-left: auto;}
+    footer a{color: inherit;}
+    footer ul:first-child{width: 13%;}
+    footer ul:first-child li:nth-of-type(2) a{max-width: 135px; background: url('../images/ico_appstore.png') left center / 75% no-repeat;}
+    footer ul:first-child li:last-of-type a{max-width: 150px; background: url('../images/ico_googleplay.png') left center / 75% no-repeat;}
+    footer ul:first-child li:not(:last-of-type){margin-bottom: max(0.7vh, 10px);}
+
+    footer ul:first-child li:first-of-type,
+    footer ul:nth-child(2) li:nth-child(1){font-size: clamp(18px, 2vh, 28px); margin-bottom: max(0.7vh, 10px);}
+
+    footer ul:nth-child(2){width: 15%;}
+    footer ul:nth-child(2) li:not(:nth-child(1), :nth-child(4)){font-size: clamp(16px, 1.5vh, 20px); margin-bottom: 1vh;}
+    footer ul:nth-child(2) li:nth-child(4){font-size: clamp(16px, 1.5vh, 20px);}
+    footer ul:nth-child(2) li:last-child a::after{
+        width: 20px; height: 20px; top: 2px; right: -28px;
+        background: url('../images/ico_talk.png') center / 100% no-repeat;
+    }
+
+    footer p:nth-child(3){width: 45%; font-size: clamp(12px, 1.3vh, 18px); line-height: 2;}
+    footer ul:last-of-type{width: 18%; font-size: clamp(14px, 1.3vh, 18px);}
+    footer ul:last-of-type li:not(:last-child){margin-bottom: 1.5vh;}
+    .fClose{
+        right: -1.5%; bottom: 10vh; width: 30px; height: 30px;
+        background: url('../images/ico_close.svg') left center / 100% no-repeat;
+    }
+}
+
+/* global Fin */
+
+
+/* page */
+
+@media screen and (max-width: 767px){
+    section [id$="Con"] h2,
+    #aboutLushCon .innerCon,
+    #productCon .innerCon > *:not(.innerCon h3),
+    #ideologyCon .innerCon
+    /* section [id$="Con"]:not(#aboutLushCon , #ideologyCon) > div > * */
+    {margin: 0 auto; padding: 0 5%;}
+
+
+
+    section [id$="Con"]{
+        background-position: center; background-size: cover; background-repeat: no-repeat;
+        width: 100%; height: calc(var(--vh, 1vh) * 100); position: relative; scroll-snap-align: start;
+    }
+    [id$="Con"] h2{width: 100%; color: var(--GS01); transition: all 0.3s ease-in-out;}
+    [id$="Con"] h2.active{opacity: 0;}
+    [id$="Con"] > div{
+        position: absolute; z-index: 10; transition: all 0.3s ease-in-out;
+        background-color: rgba( 255, 251, 247, 0.8); backdrop-filter: blur(5px);
+    }
+    [id$="Con"] h3{line-height: 1;}
+    [id$="Con"] :is(span, strong){line-height: 1.2;}
+    [id$="Con"] div > h3{
+        font-size: clamp(30px, 4vh, 40px); -webkit-text-stroke-width: 1px; text-shadow: 0px 4px 4px rgba(26, 25, 25, 0.3);
+    }
+    [id$="Con"] > div > p{font-size: clamp(16px, 1.7vh, 24px);}
+    #indexCon{background-image: url('../images/bg_index.png'); display: flex; align-items: flex-end}
+    #indexCon h2{font-size: clamp(48px, 7vh, 80px); margin-bottom: var(--sp18);}
+    [id$="Con"]:not(#indexCon) h2 small,
+    [id$="Con"]:not(#indexCon) h2 span{
+        font-size: clamp(16px, 1.5vh, 20px); display: block; text-shadow: 4px 4px 5px rgba(26, 25, 25, 0.5);
+    }
+    [id$="Con"]:not(#indexCon) h2 strong{
+        display: block; margin-bottom: var(--sp01); font-size: clamp(36px, 5vh, 48px);
+        text-shadow: 4px 4px 5px rgba(26, 25, 25, 0.3);
+    }
+
+    [id$="Con"] > div{
+        transform: translate(100%); transition: all 0.5s ease-in-out; opacity: 0;
+    }
+    [id$="Con"] > div.active{
+        transform: translate(-0%); opacity: 1;
+    }
+    
+    #aboutLushCon{
+        background-image: url('../images/bg_aboutLush.png'); overflow-x: hidden;
+        display: flex; justify-content: center; padding-top: 12vh; box-sizing: border-box;
+    }
+    #aboutLushCon h2{align-self: flex-end; margin-bottom: var(--sp20);}
+    #aboutLushCon h2 strong{max-width: 380px;}
+    #aboutLushCon h2 span{max-width: 600px;}
+    #aboutLushCon .innerCon{
+        width: 90%; 
+        height: calc(calc(var(--vh, 1vh) * 100) - 23vh);
+        /* height: calc(100dvh - 170px); */
+        border-radius: 0px 50px 0px 50px; text-align: center;
+        padding: 5vh 7% 2vh; box-sizing: border-box; 
+        /* overflow: hidden; */
+    }
+    #aboutLushCon div h3{
+        margin: 0 auto var(--sp1); max-width: 700px; padding-bottom: 2vh;
+        color: var(--GnS06); border-bottom: 2px solid var(--GnS07);
+    }
+    #aboutLushCon .innerCon div{margin: 0 auto var(--sp03);}
+    #aboutLushCon div > p{
+        margin: 0 auto; max-width: 750px; color: var(--GnS08); 
+        font-size: clamp(14px, 1.3vh, 18px); line-height: 1.5;
+    }
+    #aboutLushCon div > p:nth-child(2),
+    #aboutLushCon div li p:nth-child(2){margin-bottom: var(--sp1);}
+    #aboutLushCon div ul{
+        width: 98%; max-width: 280px; margin: 0 auto;
+        overflow-y: scroll; height: calc(calc(var(--vh, 1vh) * 100) - 65vh);
+    }
+    #aboutLushCon div li{color: var(--GnS09);}
+    #aboutLushCon div li:not(:last-child){margin-bottom: var(--sp05);}
+    #aboutLushCon div li strong::before{    
+        content: ''; display: block; width: 20vw; height: 8vh;
+        margin: 0 auto var(--sp02); background-repeat: no-repeat; background-position: center;
+    }
+    #aboutLushCon div li:first-child strong::before{background-image: url('../images/ico_animal.svg');}
+    #aboutLushCon div li:nth-child(2) strong::before{background-image: url('../images/ico_bathbomb.svg');}
+    #aboutLushCon div li:nth-child(3) strong::before{background-image: url('../images/ico_vegan.svg');}
+    #aboutLushCon div li:last-child strong::before{background-image: url('../images/ico_customer.svg');}
+    #aboutLushCon div li strong{font-size: clamp(16px, 1.5vh, 20px); display: block; margin-bottom: var(--sp02);}
+    #aboutLushCon div li p{font-size: clamp(14px, 1.3vh, 18px); line-height: 1.5; max-width: 300px;}
+
+    #aboutLushCon .innerCon > ul::-webkit-scrollbar{display: none;}
+
+    #productCon{
+        background-image: url('../images/bg_product.png');
+        display: flex; justify-content: center;
+    }
+    #productCon h2{
+        text-align: right; align-self: flex-end; margin-bottom: var(--sp20);
+        padding: 0px 13% 0px 5%;
+    }
+    #productCon h2 strong,
+    #productCon h2 span{max-width: 500px; margin-left: auto;}
+    #productCon .innerCon{
+        width: 100%; height: calc(var(--vh, 1vh) * 100); padding: 12vh 4%; box-sizing: border-box; text-align: center;
+    }
+    #productCon div h3{
+        max-width: 700px; padding-bottom: 2vh; margin: 0 auto var(--sp07);
+        color: var(--BS06); border-bottom: 2px solid var(--BS07);
+    }
+    #productCon ul{
+        display: flex; flex-direction: column; align-items: center;
+        overflow-y: scroll; height: 60vh;
+    }
+    #productCon li{
+        width: 100%; max-width: 350px; box-sizing: border-box;
+        padding: 2vh 3vh;
+    }
+    #productCon li:not(:last-child){border-bottom: 1px solid rgba( 0, 45, 77, 0.7);}
+    #productCon li > div{
+        width: 100%; height: 100%; max-width: 350px; height: 23vh; position: relative; overflow: hidden; color: var(--BS08);
+        margin: 0 auto; padding: 3vh 3%; box-sizing: border-box;
+    }
+    #productCon li > div::before{
+        content: ''; display: block; width: 100%; height: 100%; position: absolute; left: 0; top: 0;
+        background-repeat: no-repeat; background-position: center; background-size: cover;
+        opacity: 0; transition: all 0.5s ease-in-out;
+    }
+    #productCon li:hover > div::before{opacity: 1;}
+    #productCon li:first-child:hover > div::before{background-image: url('../images/pro_bath.png');}
+    #productCon li:nth-child(2):hover > div::before{background-image: url('../images/pro_shower.png');}
+    #productCon li:nth-child(3):hover > div::before{background-image: url('../images/pro_body.png');}
+    #productCon li:nth-child(4):hover > div::before{background-image: url('../images/pro_hair.png');}
+    #productCon li:nth-child(5):hover > div::before{background-image: url('../images/pro_face.png');}
+    #productCon li:nth-child(6):hover > div::before{background-image: url('../images/pro_makeup.png');}
+    #productCon li:nth-child(7):hover > div::before{background-image: url('../images/pro_fragrance.png');}
+    #productCon li:last-child:hover > div::before{background-image: url('../images/pro_gift.png');}
+    #productCon li:hover :is(strong, p, a){transition: all 0.3s ease-in-out;}
+    #productCon li strong{font-size: clamp(22px, 2.2vh, 28px); line-height: 1; margin-bottom: var(--sp03); display: block;}
+    #productCon li p{font-size: clamp(14px, 1.3vh, 18px); line-height: 1.5; max-width: 310px;}
+    #productCon li a{
+        font-size: clamp(14px, 1.3vh, 18px); line-height: 7vh; color: var(--GS01); display: block; 
+        background-color: rgba( 0, 74, 128, 0.5); position: absolute; width: 100%; max-width: 350px; 
+        left: 0; bottom: -8vh; opacity: 1; z-index: 1;
+    }
+    #productCon li:hover :is(strong, p){opacity: 0;}
+    #productCon li:hover a{bottom: 0; opacity: 1;}
+
+    #ideologyCon{
+        background-image: url('../images/bg_landValue.jpg');
+        display: flex; justify-content: center; padding-top: 12vh; box-sizing: border-box;
+    }
+    #ideologyCon h2{align-self: flex-start; padding-top: 12vh;}
+    #ideologyCon h2 strong{max-width: 400px;}
+    #ideologyCon h2 span{max-width: 600px;}
+    #ideologyCon .innerCon{
+        width: 90%; 
+        /* height: calc(100dvh - 170px); */
+        height: calc(calc(var(--vh, 1vh) * 100) - 23vh);
+        border-radius: 0px 50px 0px 50px; padding: 5vh 7% 3vh; box-sizing: border-box;
+    }
+    #ideologyCon div h3{
+        margin-bottom: var(--sp05); max-width: 700px; padding-bottom: 2vh;
+        color: var(--OS07); border-bottom: 2px solid var(--OS08);
+    }
+    #ideologyCon div ul{
+        overflow-y: scroll; height: 65%;
+        -webkit-overflow-scrolling: touch;
+    }
+    #ideologyCon div li{width: 100%; max-width: 700px; color: var(--OS09);}
+    #ideologyCon div li:last-child{padding-top: 5vh;}
+    #ideologyCon div li > b{font-size: clamp(16px, 1.5vh, 20px); display: block; margin-bottom: var(--sp03);}
+    #ideologyCon div li p{font-size: clamp(14px, 1.3vh, 18px); line-height: 1.5;}
+    #ideologyCon div li p:not(:last-child){margin-bottom: var(--sp02);}
+
+    #lushHistoryCon{
+        background-image: url('../images/bg_lushHistory.png'); overflow-x: hidden;
+        display: flex; justify-content: center;
+    }
+    #lushHistoryCon h2{align-self: flex-start; padding-top: 20vh;}
+    #lushHistoryCon .innerCon{
+        width: 100%; height: calc(var(--vh, 1vh) * 100); padding: 12vh 4% 5vh; box-sizing: border-box;
+    }
+    #lushHistoryCon .innerCon > div{
+        border-top: 2px solid var(--BS06); border-bottom: 2px solid var(--BS06);
+        /* height: calc(100dvh - 170px); */
+        height: calc(calc(var(--vh, 1vh) * 100) - 20vh);
+        padding: 5vh 7% 5vh; box-sizing: border-box; 
+    }
+    #lushHistoryCon .innerCon > div > div{
+        width: 100%; max-width: 700px; color: var(--BS07);
+    }
+    #lushHistoryCon .innerCon > div > div h3{
+        width: 100%; padding-bottom: 2vh;
+        border-bottom: 2px solid var(--BS07); margin-bottom: var(--sp03);
+    }
+    #lushHistoryCon .innerCon > div > div p{
+        width: 100%; margin-bottom: var(--sp05);
+        font-size: clamp(14px, 1.3vh, 18px); line-height: 1.5;
+    }
+    #lushHistoryCon .learnBtn::before{border: 1px solid var(--BS06);}
+    #lushHistoryCon .learnBtn::after{background: url('../images/btn_arrowBS.png') center / 100% no-repeat;}
+    #lushHistoryCon .learnBtn{color: var(--BS07); margin-bottom: var(--sp05);}
+    #lushHistoryCon div ol{
+        width: 95%; max-width: 700px;
+        overflow-y: scroll; height: calc(calc(var(--vh, 1vh) * 100) - 60vh);
+    }
+    #lushHistoryCon div li{
+        background-color: rgba( 0, 74, 128, 0.5); border-radius: 0 30px 0 30px; color: var(--GS01);
+        padding: 2vh 5vh 3vh; box-sizing: border-box;
+    }
+    #lushHistoryCon div li:not(:last-child){margin-bottom: var(--sp02);}
+    #lushHistoryCon div li strong{
+        font-size: clamp(26px, 3vh, 30px); display: block; margin-bottom: var(--sp1);
+    }
+    #lushHistoryCon div li p{font-size: clamp(14px, 1.3vh, 18px); line-height: 1.5;}
+
+    #brandPolicyCon{
+        background-image: url('../images/bg_brandPolicy.jpg'); overflow-x: hidden;
+        display: flex; justify-content: center;
+    }
+    #brandPolicyCon h2{align-self: flex-end; margin-bottom: var(--sp20);}
+    #brandPolicyCon h2 strong,
+    #brandPolicyCon h2 span{max-width: 500px;}
+    #brandPolicyCon .innerCon{
+        width: 100%; height: calc(var(--vh, 1vh) * 100); 
+        padding: 12vh 4% 11vh; box-sizing: border-box;
+    }
+    #brandPolicyCon .innerCon > div{
+        /* display: flex; justify-content: space-between; align-items: flex-end; */
+        padding-right: 5%; box-sizing: border-box; margin-bottom: var(--sp05);
+    }
+    #brandPolicyCon .innerCon > div > div{width: 100%; margin-bottom: var(--sp03);}
+    #brandPolicyCon .innerCon > div h3{
+        max-width: 700px; color: var(--RS06); padding-bottom: 2vh;
+        border-bottom: 2px solid var(--RS08); margin-bottom: var(--sp03);
+    }
+    #brandPolicyCon .innerCon > div p{
+        max-width: 700px; color: var(--RS08);
+        font-size: clamp(14px, 1.3vh, 18px); line-height: 1.5;
+    }
+    #brandPolicyCon .learnBtn::before{border: 1px solid var(--RS08);}
+    #brandPolicyCon .learnBtn::after{top: 3px; right: -25px; background: url('../images/btn_arrowRS.png') center / 100% no-repeat;}
+    #brandPolicyCon .learnBtn{color: var(--RS08); margin-bottom: var(--sp02);}
+    #brandPolicyCon .innerCon > ul{
+        display: block;
+        color: var(--GS01); width: 100%; height: calc(calc(var(--vh, 1vh) * 100) - 50vh);
+        overflow-y: scroll; overflow-x: hidden; text-align: center;
+    }
+    #brandPolicyCon .innerCon li:not(:last-child){margin-bottom: var(--sp03);}
+    #brandPolicyCon .innerCon li{
+        width: 90%; max-width: 400px; background-color: rgba(153, 0, 78, 0.4);
+        border-radius: 30px; padding: 2.5vh 2.5%; box-sizing: border-box;
+        margin: 0 auto;
+    }
+    #brandPolicyCon .innerCon li strong{
+        display: block; font-size: clamp(26px, 3vh, 30px); line-height: 1.3;
+        width: 100%; max-width: 300px; margin: 0 auto var(--sp02);
+    }
+    #brandPolicyCon .innerCon li:not(:first-child, :nth-child(2), :last-child) strong{max-width: 200px;}
+    #brandPolicyCon .innerCon li p{
+        font-size: clamp(14px, 1.3vh, 18px); line-height: 1.5; 
+        width: 100%; max-width: 300px; margin: 0 auto;
+    }
+    #brandPolicyCon .innerCon > ul::-webkit-scrollbar{display: none;}
+}
+
+/* mobile tablet */
+/* @media screen and (max-width: 1279px){} */
+
+@media screen and (min-width: 768px) and (max-width: 1279px){
+    section [id$="Con"] h2,
+    #aboutLushCon .innerCon,
+    #productCon .innerCon > *:not(.innerCon h3),
+    #ideologyCon .innerCon
+    /* section [id$="Con"]:not(#aboutLushCon , #ideologyCon) > div > * */
+    {margin: 0 auto; padding: 0 5%;}
+
+
+
+    section [id$="Con"]{
+        background-position: center; background-size: cover; background-repeat: no-repeat;
+        width: 100%; height: calc(var(--vh, 1vh) * 100); position: relative; scroll-snap-align: start;
+    }
+    [id$="Con"] h2{width: 100%; color: var(--GS01); transition: all 0.3s ease-in-out;}
+    [id$="Con"] h2.active{opacity: 0;}
+    [id$="Con"] > div{
+        position: absolute; z-index: 10; transition: all 0.3s ease-in-out;
+        background-color: rgba( 255, 251, 247, 0.8); backdrop-filter: blur(5px);
+    }
+    [id$="Con"] h3{line-height: 1;}
+    [id$="Con"] :is(span, strong){line-height: 1.2;}
+    [id$="Con"] div > h3{
+        font-size: clamp(56px, 8vh, 76px); -webkit-text-stroke-width: 1px; text-shadow: 0px 4px 4px rgba(26, 25, 25, 0.3);
+    }
+    [id$="Con"] > div > p{font-size: clamp(18px, 2vh, 24px); line-height: 1.5;}
+    #indexCon{background-image: url('../images/bg_index.png'); display: flex; align-items: flex-end}
+    #indexCon h2{font-size: clamp(80px, 10vh, 104px); margin-bottom: var(--sp18);}
+    [id$="Con"]:not(#indexCon) h2 small,
+    [id$="Con"]:not(#indexCon) h2 span{
+        font-size: clamp(18px, 2vh, 24px); display: block; text-shadow: 4px 4px 5px rgba(26, 25, 25, 0.5);
+    }
+    [id$="Con"]:not(#indexCon) h2 strong{
+        display: block; margin-bottom: var(--sp01); font-size: clamp(56px, 8vh, 76px);
+        text-shadow: 4px 4px 5px rgba(26, 25, 25, 0.3);
+    }
+
+    [id$="Con"] > div{
+        transform: translate(100%); transition: all 0.5s ease-in-out; opacity: 0;
+    }
+    [id$="Con"] > div.active{
+        transform: translate(-0%); opacity: 1;
+    }
+    
+    #aboutLushCon{
+        background-image: url('../images/bg_aboutLush.png'); overflow-x: hidden;
+        display: flex; justify-content: center; padding-top: 11vh; box-sizing: border-box;
+    }
+    #aboutLushCon h2{align-self: flex-end; margin-bottom: var(--sp20);}
+    #aboutLushCon h2 strong{max-width: 750px;}
+    #aboutLushCon .innerCon{
+        /* height: calc(100dvh - 200px); */
+        height: calc(calc(var(--vh, 1vh) * 100) - 20vh);
+        width: 90%;
+        border-radius: 0px 130px 0px 130px; text-align: center;
+        padding: 3vh 7% 3vh; box-sizing: border-box; overflow: hidden;
+    }
+    #aboutLushCon div h3{
+        margin: 0 auto var(--sp1); max-width: 800px; padding-bottom: 2vh;
+        color: var(--GnS06); border-bottom: 2px solid var(--GnS07);
+    }
+    #aboutLushCon .innerCon div{margin: 0 auto var(--sp05);}
+    #aboutLushCon div > p{
+        margin: 0 auto; max-width: 800px; color: var(--GnS08);
+        font-size: clamp(16px, 1.5vh, 24px); line-height: 1.5;
+    }
+    #aboutLushCon div > p:nth-child(2),
+    #aboutLushCon div li p:nth-child(2){margin-bottom: var(--sp1);}
+    #aboutLushCon div ul{
+        display: flex; overflow-x: scroll; overflow-y: hidden; flex-wrap: nowrap;
+        width: 98%; gap: 7%;
+    }
+    #aboutLushCon div li{color: var(--GnS09); flex: 0 0 270px;}
+    #aboutLushCon div li strong::before{    
+        content: ''; display: block; width: 10vw; height: 9vh; margin: 0 auto var(--sp02);
+        background-repeat: no-repeat; background-position: center;
+    }
+    #aboutLushCon div li:first-child strong::before{background-image: url('../images/ico_animal.svg');}
+    #aboutLushCon div li:nth-child(2) strong::before{background-image: url('../images/ico_bathbomb.svg');}
+    #aboutLushCon div li:nth-child(3) strong::before{background-image: url('../images/ico_vegan.svg');}
+    #aboutLushCon div li:last-child strong::before{background-image: url('../images/ico_customer.svg');}
+    #aboutLushCon div li strong{font-size: clamp(18px, 2vh, 28px); display: block; margin-bottom: var(--sp02);}
+    #aboutLushCon div li p{font-size: clamp(16px, 1.7vh, 24px); line-height: 1.5; max-width: 280px;}
+    #aboutLushCon .innerCon > ul::-webkit-scrollbar{display: none;}
+
+    #productCon{
+        background-image: url('../images/bg_product.png');
+        display: flex; justify-content: center;
+    }
+    #productCon h2{
+        text-align: right; align-self: flex-end; margin-bottom: var(--sp20);
+        padding: 0px 7%;
+    }
+    #productCon .innerCon{
+        width: 100%; height: calc(var(--vh, 1vh) * 100); padding: 12vh 4%; box-sizing: border-box; text-align: center;
+    }
+    #productCon div h3{
+        max-width: 800px; padding-bottom: 2vh; margin: 0 auto var(--sp08);
+        color: var(--BS06); border-bottom: 2px solid var(--BS07);
+    }
+    #productCon ul{display: flex; flex-wrap: wrap; justify-content: center; max-width: 1180px;}
+    #productCon li{width: 25%; max-width: 378.5px; box-sizing: border-box;}
+    #productCon :is(li:first-child, li:nth-child(2), li:nth-child(3), li:nth-child(4)){
+        padding: 0vh 1vh 2vh; border-bottom: 1px solid rgba( 0, 45, 77, 0.7);
+    }
+    #productCon :is(li:nth-child(5), li:nth-child(6), li:nth-child(7), li:last-child){padding: 1.5vh 1vh 1vh;}
+    #productCon li:not(:nth-child(4n+1)){border-left: 1px solid rgba( 0, 45, 77, 0.7);}
+    #productCon li > div{
+        width: 100%; height: 100%; max-width: 350px; position: relative; overflow: hidden; color: var(--BS08);
+        margin: 0 auto; padding: 1vh 3%; box-sizing: border-box;
+    }
+    #productCon li > div::before{
+        content: ''; display: block; width: 100%; height: 100%; position: absolute; left: 0; top: 0;
+        background-repeat: no-repeat; background-position: center; background-size: cover;
+        opacity: 0; transition: all 0.5s ease-in-out;
+    }
+    #productCon li:hover > div::before{opacity: 1;}
+    #productCon li:first-child:hover > div::before{background-image: url('../images/pro_bath.png');}
+    #productCon li:nth-child(2):hover > div::before{background-image: url('../images/pro_shower.png');}
+    #productCon li:nth-child(3):hover > div::before{background-image: url('../images/pro_body.png');}
+    #productCon li:nth-child(4):hover > div::before{background-image: url('../images/pro_hair.png');}
+    #productCon li:nth-child(5):hover > div::before{background-image: url('../images/pro_face.png');}
+    #productCon li:nth-child(6):hover > div::before{background-image: url('../images/pro_makeup.png');}
+    #productCon li:nth-child(7):hover > div::before{background-image: url('../images/pro_fragrance.png');}
+    #productCon li:last-child:hover > div::before{background-image: url('../images/pro_gift.png');}
+    #productCon li:hover :is(strong, p, a){transition: all 0.3s ease-in-out;}
+    #productCon li strong{font-size: clamp(26px, 3vh, 30px); line-height: 1; margin-bottom: var(--sp03); display: block;}
+    #productCon li p{font-size: clamp(16px, 1.5vh, 20px); line-height: 1.5;}
+    #productCon li a{
+        font-size: clamp(16px, 1.5vh, 20px); line-height: 7vh; color: var(--GS01); display: block; 
+        background-color: rgba( 0, 74, 128, 0.5); position: absolute; width: 100%; max-width: 350px; 
+        left: 0; bottom: -8vh; opacity: 1; z-index: 1;
+    }
+    #productCon li:hover :is(strong, p){opacity: 0;}
+    #productCon li:hover a{bottom: 0; opacity: 1;}
+
+    #ideologyCon{
+        background-image: url('../images/bg_landValue.jpg');
+        display: flex; justify-content: center; padding-top: 12vh; box-sizing: border-box;
+    }
+    #ideologyCon h2{align-self: flex-start; padding-top: 12vh;}
+    #ideologyCon h2 strong{max-width: 860px;}
+    #ideologyCon .innerCon{
+        width: 90%; height: calc(calc(var(--vh, 1vh) * 100) - 20vh);
+        border-radius: 0px 130px 0px 130px; padding: 5vh 7% 3vh; box-sizing: border-box;
+    }
+    #ideologyCon div h3{
+        margin-bottom: var(--sp05); max-width: 1160px; padding-bottom: 2vh;
+        color: var(--OS07); border-bottom: 2px solid var(--OS08);
+    }
+    #ideologyCon div ul{
+        display: flex; justify-content: space-between; 
+        overflow-y: scroll; height: 65%;
+        /* -webkit-overflow-scrolling: touch; */
+    }
+    #ideologyCon div li{width: 47%; max-width: 700px; color: var(--OS09);}
+    #ideologyCon div li:last-child{padding-top: 5vh;}
+    #ideologyCon div li > b{font-size: clamp(18px, 2vh, 28px); display: block; margin-bottom: var(--sp03);}
+    #ideologyCon div li p{font-size: clamp(16px, 1.7vh, 24px); line-height: 1.5;}
+    #ideologyCon div li p:not(:last-child){margin-bottom: var(--sp02);}
+
+    #lushHistoryCon{
+        background-image: url('../images/bg_lushHistory.png'); overflow-x: hidden;
+        display: flex; justify-content: center;
+    }
+    #lushHistoryCon h2{align-self: flex-start; padding-top: 18vh;}
+    #lushHistoryCon .innerCon{
+        width: 100%; height: calc(var(--vh, 1vh) * 100); padding: 12vh 5% 10vh; box-sizing: border-box;
+    }
+    #lushHistoryCon .innerCon > div{
+        display: flex; justify-content: space-between; align-items: center;
+        border-top: 2px solid var(--BS06); border-bottom: 2px solid var(--BS06);
+        padding: 3vh 0; box-sizing: border-box;
+    }
+    #lushHistoryCon .innerCon > div > div{width: 40%; max-width: 700px; color: var(--BS07);}
+    #lushHistoryCon .innerCon > div > div h3{
+        width: 100%; padding-bottom: 2vh;
+        border-bottom: 2px solid var(--BS07); margin-bottom: var(--sp03);
+    }
+    #lushHistoryCon .innerCon > div > div p{
+        width: 90%; margin-bottom: var(--sp05);
+        font-size: clamp(16px, 1.5vh, 24px); line-height: 1.5;
+    }
+    #lushHistoryCon .learnBtn::before{border: 1px solid var(--BS06);}
+    #lushHistoryCon .learnBtn::after{background: url('../images/btn_arrowBS.png') center / 100% no-repeat;}
+    #lushHistoryCon .learnBtn{color: var(--BS07);}
+    #lushHistoryCon div ol{width: 57%; max-width: 860px;}
+    #lushHistoryCon div li{
+        background-color: rgba( 0, 74, 128, 0.5); border-radius: 0 50px 0 50px; color: var(--GS01);
+        padding: 2vh 3vh 3vh; box-sizing: border-box;
+    }
+    #lushHistoryCon div li:not(:last-child){margin-bottom: var(--sp02);}
+    #lushHistoryCon div li strong{font-size: clamp(30px, 4vh, 40px); margin-bottom: var(--sp03);}
+    #lushHistoryCon div li p{font-size: clamp(16px, 1.5vh, 24px); line-height: 1.5;}
+
+    #brandPolicyCon{
+        background-image: url('../images/bg_brandPolicy.jpg'); overflow-x: hidden;
+        display: flex; justify-content: center;
+    }
+    #brandPolicyCon h2{align-self: flex-end; margin-bottom: var(--sp20);}
+    #brandPolicyCon h2 strong{max-width: 1100px;}
+    #brandPolicyCon .innerCon{
+        width: 100%; height: calc(var(--vh, 1vh) * 100); padding: 12vh 4% 11vh; box-sizing: border-box;
+    }
+    #brandPolicyCon .innerCon > div{
+        display: flex; justify-content: space-between; align-items: flex-end;
+        padding-right: 5%; box-sizing: border-box; margin-bottom: 4vh;
+    }
+    #brandPolicyCon .innerCon > div > div{width: 72%;}
+    #brandPolicyCon .innerCon > div h3{
+        max-width: 800px; color: var(--RS06); padding-bottom: 2vh;
+        border-bottom: 2px solid var(--RS08); margin-bottom: var(--sp03);
+    }
+    #brandPolicyCon .innerCon > div p{
+        max-width: 800px; color: var(--RS08); font-size: clamp(16px, 1.5vh, 24px); line-height: 1.5;
+    }
+    #brandPolicyCon .learnBtn::before{border: 1px solid var(--RS08);}
+    #brandPolicyCon .learnBtn::after{top: 3px; right: -25px; background: url('../images/btn_arrowRS.png') center / 100% no-repeat;}
+    #brandPolicyCon .learnBtn{color: var(--RS08); margin-bottom: var(--sp02);}
+    #brandPolicyCon .innerCon > ul{
+        display: flex; flex-wrap: nowrap; gap: 3%; color: var(--GS01); width: 98%;
+        overflow-x: scroll; overflow-y: hidden; text-align: center;
+    }
+    #brandPolicyCon .innerCon li{
+        width: 38%; max-width: 380px; flex: 0 0 auto; background-color: rgba(153, 0, 78, 0.4);
+        align-content: center; border-radius: 30px;
+        padding: 2.5vh 2.5%; box-sizing: border-box;
+    }
+    #brandPolicyCon .innerCon li strong{
+        display: block; font-size: clamp(30px, 4vh, 40px);
+        width: 100%; max-width: 200px; margin: 0 auto var(--sp02);
+    }
+    #brandPolicyCon .innerCon li:not(:first-child, :nth-child(2), :last-child) strong{max-width: 160px;}
+    #brandPolicyCon .innerCon li p{
+        font-size: clamp(16px, 1.7vh, 24px); line-height: 1.5;
+        width: 100%; max-width: 280px; margin: 0 auto;
+    }
+    #brandPolicyCon .innerCon > ul::-webkit-scrollbar{display: none;}
+}
+
+/* descktop tablet */
+/* @media screen and (min-width: 768px){} */
+
+@media screen and (min-width: 1280px){
+    section [id$="Con"] h2,
+    #aboutLushCon .innerCon,
+    #productCon .innerCon > *:not(.innerCon h3),
+    #ideologyCon .innerCon
+    /* section [id$="Con"]:not(#aboutLushCon , #ideologyCon) > div > * */
+    {margin: 0 auto; max-width: 1720px; padding: 0 3%;}
+
+
+
+    section [id$="Con"]{
+        background-position: center; background-size: cover; background-repeat: no-repeat;
+        width: 100%; height: calc(var(--vh, 1vh) * 100); position: relative; scroll-snap-align: start;
+    }
+    [id$="Con"] h2{width: 100%; color: var(--GS01); transition: all 0.3s ease-in-out;}
+    [id$="Con"] h2.active{opacity: 0;}
+    [id$="Con"] > div{
+        position: absolute; z-index: 10; transition: all 0.3s ease-in-out;
+        background-color: rgba( 255, 251, 247, 0.8); backdrop-filter: blur(5px);
+    }
+    [id$="Con"] h3{line-height: 1;}
+    [id$="Con"] :is(span, strong){line-height: 1.2;}
+    [id$="Con"] div > h3{
+        font-size: clamp(56px, 8vh, 76px); -webkit-text-stroke-width: 1px; text-shadow: 0px 4px 4px rgba(26, 25, 25, 0.3);
+    }
+    [id$="Con"] > div > p{font-size: clamp(18px, 2vh, 24px); line-height: 1.5;}
+    #indexCon{background-image: url('../images/bg_index.png'); display: flex; align-items: flex-end}
+    #indexCon h2{font-size: clamp(96px, 12vh, 128px); margin-bottom: var(--sp18);}
+    [id$="Con"]:not(#indexCon) h2 small,
+    [id$="Con"]:not(#indexCon) h2 span{
+        font-size: clamp(18px, 2vh, 24px); line-height: 1.5; 
+        display: block; text-shadow: 4px 4px 5px rgba(26, 25, 25, 0.5);
+    }
+    [id$="Con"]:not(#indexCon) h2 strong{
+        display: block; margin-bottom: var(--sp01); font-size: clamp(80px, 10vh, 104px);
+        text-shadow: 4px 4px 5px rgba(26, 25, 25, 0.3);
+    }
+
+    [id$="Con"] > div{
+        transform: translate(100%); transition: all 0.5s ease-in-out; opacity: 0;
+    }
+    [id$="Con"] > div.active{
+        transform: translate(-0%); opacity: 1;
+    }
+    
+    #aboutLushCon{
+        background-image: url('../images/bg_aboutLush.png'); overflow-x: hidden;
+        display: flex; justify-content: center; padding-top: 12vh; box-sizing: border-box;
+    }
+    #aboutLushCon h2{align-self: flex-end; margin-bottom: var(--sp20);}
+    #aboutLushCon h2 strong{max-width: 750px;}
+    #aboutLushCon .innerCon{
+        width: 90%; height: calc(calc(var(--vh, 1vh) * 100) - 22vh);
+        border-radius: 0px 150px 0px 150px; text-align: center;
+        padding: 5vh 7% 2vh; box-sizing: border-box;
+    }
+    #aboutLushCon div h3{
+        margin: 0 auto var(--sp1); max-width: 800px; padding-bottom: 2vh;
+        color: var(--GnS06); border-bottom: 2px solid var(--GnS07);
+    }
+    #aboutLushCon .innerCon div{margin: 0 auto var(--sp05);}
+    #aboutLushCon div > p{
+        margin: 0 auto; max-width: 780px; color: var(--GnS08); 
+        font-size: clamp(16px, 1.7vh, 24px); line-height: 1.5;
+    }
+    #aboutLushCon div > p:nth-child(2),
+    #aboutLushCon div li p:nth-child(2){margin-bottom: var(--sp1);}
+    #aboutLushCon div ul{display: flex; gap: 3%; justify-content: space-around;}
+    #aboutLushCon div li{color: var(--GnS09);}
+    #aboutLushCon div li strong::before{    
+        content: ''; display: block; width: 5vw; height: 9vh; margin: 0 auto var(--sp02);
+        background-repeat: no-repeat; background-position: center;
+    }
+    #aboutLushCon div li:first-child strong::before{background-image: url('../images/ico_animal.svg');}
+    #aboutLushCon div li:nth-child(2) strong::before{background-image: url('../images/ico_bathbomb.svg');}
+    #aboutLushCon div li:nth-child(3) strong::before{background-image: url('../images/ico_vegan.svg');}
+    #aboutLushCon div li:last-child strong::before{background-image: url('../images/ico_customer.svg');}
+    #aboutLushCon div li strong{font-size: clamp(18px, 2vh, 28px); display: block; margin-bottom: var(--sp02);}
+    #aboutLushCon div li p{font-size: clamp(16px, 1.7vh, 24px); line-height: 1.5; max-width: 280px;}
+
+    #productCon{
+        background-image: url('../images/bg_product.png');
+        display: flex; justify-content: center;
+    }
+    #productCon h2{
+        text-align: right; align-self: flex-end; margin-bottom: var(--sp20);
+        padding: 0px 5%;
+    }
+    #productCon .innerCon{
+        width: 100%; height: calc(var(--vh, 1vh) * 100); padding: 12vh 4%; box-sizing: border-box; text-align: center;
+    }
+    #productCon div h3{
+        max-width: 800px; padding-bottom: 2vh; margin: 0 auto var(--sp08);
+        color: var(--BS06); border-bottom: 2px solid var(--BS07);
+    }
+    #productCon ul{display: flex; flex-wrap: wrap; justify-content: center;}
+    #productCon li{width: 25%; max-width: 378.5px; box-sizing: border-box;}
+    #productCon :is(li:first-child, li:nth-child(2), li:nth-child(3), li:nth-child(4)){
+        padding: 0vh 1vh 2vh; border-bottom: 1px solid rgba( 0, 45, 77, 0.7);
+    }
+    #productCon :is(li:nth-child(5), li:nth-child(6), li:nth-child(7), li:last-child){padding: 1.5vh 1vh 1vh;}
+    #productCon li:not(:nth-child(4n+1)){border-left: 1px solid rgba( 0, 45, 77, 0.7);}
+    #productCon li > div{
+        width: 100%; max-width: 350px; height: 23vh; position: relative; overflow: hidden; color: var(--BS08);
+        margin: 0 auto; padding: 1vh 3%; box-sizing: border-box;
+    }
+    #productCon li > div::before{
+        content: ''; display: block; width: 100%; height: 100%; position: absolute; left: 0; top: 0;
+        background-repeat: no-repeat; background-position: center; background-size: cover;
+        opacity: 0; transition: all 0.5s ease-in-out;
+    }
+    #productCon li:hover > div::before{opacity: 1;}
+    #productCon li:first-child:hover > div::before{background-image: url('../images/pro_bath.png');}
+    #productCon li:nth-child(2):hover > div::before{background-image: url('../images/pro_shower.png');}
+    #productCon li:nth-child(3):hover > div::before{background-image: url('../images/pro_body.png');}
+    #productCon li:nth-child(4):hover > div::before{background-image: url('../images/pro_hair.png');}
+    #productCon li:nth-child(5):hover > div::before{background-image: url('../images/pro_face.png');}
+    #productCon li:nth-child(6):hover > div::before{background-image: url('../images/pro_makeup.png');}
+    #productCon li:nth-child(7):hover > div::before{background-image: url('../images/pro_fragrance.png');}
+    #productCon li:last-child:hover > div::before{background-image: url('../images/pro_gift.png');}
+    #productCon li:hover :is(strong, p, a){transition: all 0.3s ease-in-out;}
+    #productCon li strong{font-size: clamp(36px, 5vh, 48px); margin-bottom: var(--sp03); display: block;}
+    #productCon li p{font-size: clamp(16px, 1.5vh, 20px); line-height: 1.5;}
+    #productCon li a{
+        font-size: clamp(18px, 2vh, 28px); line-height: 7vh; color: var(--GS01); display: block; 
+        background-color: rgba( 0, 74, 128, 0.5); position: absolute; width: 100%; max-width: 350px; 
+        left: 0; bottom: -8vh; opacity: 1; z-index: 1;
+    }
+    #productCon li:hover :is(strong, p){opacity: 0;}
+    #productCon li:hover a{bottom: 0; opacity: 1;}
+
+    #ideologyCon{
+        background-image: url('../images/bg_landValue.jpg');
+        display: flex; justify-content: center; padding-top: 12vh; box-sizing: border-box;
+    }
+    #ideologyCon h2{align-self: flex-start; padding-top: 12vh;}
+    #ideologyCon h2 strong{max-width: 860px;}
+    #ideologyCon .innerCon{
+        width: 90%; height: calc(calc(var(--vh, 1vh) * 100) - 22vh);
+        border-radius: 0px 150px 0px 150px; padding: 5vh 7% 3vh; box-sizing: border-box;
+    }
+    #ideologyCon div h3{
+        margin-bottom: var(--sp05); max-width: 1160px; padding-bottom: 2vh;
+        color: var(--OS07); border-bottom: 2px solid var(--OS08);
+    }
+    #ideologyCon div ul{
+        display: flex; justify-content: space-between; overflow-y: auto;
+    }
+    #ideologyCon div li{width: 47%; max-width: 700px; color: var(--OS09);}
+    #ideologyCon div li:last-child{padding-top: 5vh;}
+    #ideologyCon div li > b{font-size: clamp(22px, 2.2vh, 28px); display: block; margin-bottom: var(--sp03);}
+    #ideologyCon div li p{font-size: clamp(16px, 1.7vh, 24px); line-height: 1.5;}
+    #ideologyCon div li p:not(:last-child){margin-bottom: var(--sp02);}
+
+    #lushHistoryCon{
+        background-image: url('../images/bg_lushHistory.png'); overflow-x: hidden;
+        display: flex; justify-content: center;
+    }
+    #lushHistoryCon h2{align-self: flex-start; padding-top: 18vh;}
+    #lushHistoryCon .innerCon{
+        width: 100%; height: calc(var(--vh, 1vh) * 100); padding: 13vh 4% 10vh; box-sizing: border-box;
+    }
+    #lushHistoryCon .innerCon > div{
+        display: flex; justify-content: space-between; align-items: center;
+        border-top: 2px solid var(--BS06); border-bottom: 2px solid var(--BS06);
+        padding: 3vh 0; box-sizing: border-box;
+    }
+    #lushHistoryCon .innerCon > div > div{width: 40%; max-width: 700px; color: var(--BS07);}
+    #lushHistoryCon .innerCon > div > div h3{
+        width: 100%; padding-bottom: 2vh;
+        border-bottom: 2px solid var(--BS07); margin-bottom: var(--sp03);
+    }
+    #lushHistoryCon .innerCon > div > div p{
+        width: 70%; font-size: clamp(16px, 1.7vh, 24px); line-height: 1.5; margin-bottom: var(--sp05);
+    }
+    #lushHistoryCon .learnBtn::before{border: 1px solid var(--BS06);}
+    #lushHistoryCon .learnBtn::after{background: url('../images/btn_arrowBS.png') center / 100% no-repeat;}
+    #lushHistoryCon .learnBtn{color: var(--BS07);}
+    #lushHistoryCon div ol{width: 50%; max-width: 860px;}
+    #lushHistoryCon div li{
+        background-color: rgba( 0, 74, 128, 0.5); border-radius: 0 50px 0 50px; color: var(--GS01);
+        padding: 2vh 8vh 3vh 8vh; box-sizing: border-box;
+    }
+    #lushHistoryCon div li:not(:last-child){margin-bottom: var(--sp02);}
+    #lushHistoryCon div li strong{
+        display: block; font-size: clamp(30px, 4vh, 40px); margin-bottom: var(--sp1);
+    }
+    #lushHistoryCon div li p{font-size: clamp(16px, 1.7vh, 24px); line-height: 1.5;}
+
+    #brandPolicyCon{
+        background-image: url('../images/bg_brandPolicy.jpg'); overflow-x: hidden;
+        display: flex; justify-content: center;
+    }
+    #brandPolicyCon h2{align-self: flex-end; margin-bottom: var(--sp20);}
+    #brandPolicyCon h2 strong{max-width: 1100px;}
+    #brandPolicyCon .innerCon{
+        width: 100%; height: calc(var(--vh, 1vh) * 100); padding: 12vh 4% 11vh; box-sizing: border-box;
+    }
+    #brandPolicyCon .innerCon > div{
+        display: flex; justify-content: space-between; align-items: flex-end;
+        padding-right: 5%; box-sizing: border-box; margin-bottom: var(--sp05);
+    }
+    #brandPolicyCon .innerCon > div h3{
+        max-width: 800px; color: var(--RS06); padding-bottom: 2vh;
+        border-bottom: 2px solid var(--RS08); margin-bottom: var(--sp03);
+    }
+    #brandPolicyCon .innerCon > div p{
+        max-width: 800px; color: var(--RS08); font-size: clamp(16px, 1.7vh, 24px); line-height: 1.5;
+    }
+    #brandPolicyCon .learnBtn::before{border: 1px solid var(--RS08);}
+    #brandPolicyCon .learnBtn::after{background: url('../images/btn_arrowRS.png') center / 100% no-repeat;}
+    #brandPolicyCon .learnBtn{color: var(--RS08); margin-bottom: var(--sp02);}
+    #brandPolicyCon .innerCon > ul{
+        display: flex; flex-wrap: nowrap; gap: 3%; color: var(--GS01); width: 98%;
+        overflow-x: scroll; overflow-y: hidden; text-align: center;
+    }
+    #brandPolicyCon .innerCon li{
+        width: 30%; max-width: 400px; flex: 0 0 auto; background-color: rgba(153, 0, 78, 0.4);
+        align-content: center; border-radius: 30px;
+        padding: 3vh 2.5%; box-sizing: border-box;
+    }
+    #brandPolicyCon .innerCon li strong{
+        display: block; font-size: clamp(36px, 5vh, 48px);
+        width: 100%; max-width: 300px; margin: 0 auto var(--sp02);
+    }
+    #brandPolicyCon .innerCon li:not(:first-child, :nth-child(2), :last-child) strong{max-width: 200px;}
+    #brandPolicyCon .innerCon li p{
+        font-size: clamp(18px, 2vh, 28px); line-height: 1.5; width: 100%; max-width: 300px; margin: 0 auto;
+    }
+    #brandPolicyCon .innerCon > ul::-webkit-scrollbar{display: none;}
+}
+
+/* page Fin */

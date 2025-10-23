@@ -1,0 +1,642 @@
+
+section [id$="Con"],
+#productCon .innerCon,
+#lushHistoryCon .innerCon,
+#brandPolicyCon .innerCon{height: calc(var(--vh, 1vh) * 100);}
+
+section [id$="Con"],
+[id$="Con"] h2,
+#productCon .innerCon,
+#productCon li > div,
+#productCon li > div::before,
+#productCon li a,
+#lushHistoryCon .innerCon,
+#lushHistoryCon .innerCon > div > div h3,
+#brandPolicyCon .innerCon,
+#brandPolicyCon .innerCon li strong,
+#brandPolicyCon .innerCon li p{width: 100%;}
+
+[id$="Con"] h2,
+#productCon li a,
+#lushHistoryCon div li,
+#brandPolicyCon .innerCon > ul{color: var(--GS01);}
+
+#aboutLushCon,
+#aboutLushCon .innerCon,
+#productCon .innerCon,
+#productCon li,
+#productCon li > div,
+#ideologyCon,
+#ideologyCon .innerCon,
+#lushHistoryCon .innerCon,
+#lushHistoryCon .innerCon > div,
+#lushHistoryCon div li,
+#brandPolicyCon .innerCon,
+#brandPolicyCon .innerCon > div,
+#brandPolicyCon .innerCon li{box-sizing: border-box;}
+
+[id$="Con"]:not(#indexCon) h2 small,
+[id$="Con"]:not(#indexCon) h2 span,
+[id$="Con"]:not(#indexCon) h2 strong,
+#aboutLushCon div li strong,
+#productCon li strong,
+#productCon li a,
+#ideologyCon div li > b,
+#lushHistoryCon div li strong,
+#brandPolicyCon .innerCon li strong{display: block;}
+
+#aboutLushCon div li strong::before,
+#productCon li > div::before{content: ''; display: block;}
+
+section [id$="Con"],
+#productCon li > div{position: relative;}
+
+[id$="Con"] > div,
+#productCon li > div::before,
+#productCon li a{position: absolute;}
+
+section [id$="Con"]{display: flex; justify-content: center;}
+
+#aboutLushCon,
+#productCon li > div,
+#lushHistoryCon,
+#brandPolicyCon{overflow: hidden;}
+
+:is(#aboutLushCon, #productCon, #brandPolicyCon) h2{align-self: flex-end; margin-bottom: var(--sp20);}
+
+[id$="Con"] h2,
+[id$="Con"] > div,
+#productCon li:hover :is(strong, p, a){transition: all 0.3s ease-in-out;}
+
+[id$="Con"] h2.active,
+[id$="Con"] > div,
+#productCon li:hover :is(strong, p),
+#productCon li > div::before{opacity: 0;}
+
+[id$="Con"] > div.active,
+#productCon li:hover > div::before,
+#productCon li a,
+#productCon li:hover a{opacity: 1;}
+
+section [id$="Con"] h2,
+#aboutLushCon .innerCon,
+#productCon .innerCon > *:not(.innerCon h3),
+#ideologyCon .innerCon,
+#aboutLushCon div > p,
+#productCon li > div{margin: 0 auto;}
+
+[id$="Con"]:not(#indexCon) h2 strong{margin-bottom: var(--sp01);}
+
+#aboutLushCon div > p:nth-child(2),
+#aboutLushCon div li p:nth-child(2){margin-bottom: var(--sp1);}
+
+#aboutLushCon div li strong,
+#ideologyCon div li p:not(:last-child),
+#lushHistoryCon div li:not(:last-child),
+#brandPolicyCon .learnBtn{margin-bottom: var(--sp02);}
+
+#productCon li strong,
+#ideologyCon div li > b,
+#lushHistoryCon .innerCon > div > div h3,
+#brandPolicyCon .innerCon > div h3{margin-bottom: var(--sp03);}
+
+#ideologyCon div h3,
+#lushHistoryCon .innerCon > div > div p{margin-bottom: var(--sp05);}
+
+[id$="Con"] > div > p,
+[id$="Con"]:not(#indexCon) h2 small,
+[id$="Con"]:not(#indexCon) h2 span,
+#aboutLushCon div > p,
+#aboutLushCon div li p,
+#productCon li p,
+#ideologyCon div li p,
+#lushHistoryCon .innerCon > div > div p,
+#lushHistoryCon div li p,
+#brandPolicyCon .innerCon > div p,
+#brandPolicyCon .innerCon li p{line-height: 1.5;}
+
+#aboutLushCon .innerCon,
+#productCon .innerCon,
+#brandPolicyCon .innerCon > ul{text-align: center;}
+
+#brandPolicyCon .innerCon > ul::-webkit-scrollbar{display: none;}
+
+section [id$="Con"],
+#productCon li > div::before{
+    background-position: center; background-size: cover; background-repeat: no-repeat;
+}
+section [id$="Con"]{scroll-snap-align: start;}
+
+[id$="Con"] > div{
+    z-index: 10; background-color: rgba( 255, 251, 247, 0.8); backdrop-filter: blur(5px);
+}
+[id$="Con"] h3{line-height: 1;}
+
+[id$="Con"] :is(span, strong){line-height: 1.2;}
+
+[id$="Con"] div > h3{
+    -webkit-text-stroke-width: 1px; text-shadow: 0px 4px 4px rgba(26, 25, 25, 0.3);
+}
+#indexCon{background-image: url('../images/bg_index.png'); display: flex; align-items: flex-end}
+
+#indexCon h2{margin-bottom: var(--sp18);}
+
+[id$="Con"]:not(#indexCon) h2 small,
+[id$="Con"]:not(#indexCon) h2 span{text-shadow: 4px 4px 5px rgba(26, 25, 25, 0.5);}
+[id$="Con"]:not(#indexCon) h2 strong{text-shadow: 4px 4px 5px rgba(26, 25, 25, 0.3);}
+
+[id$="Con"] > div.active{transform: translate(-0%);}
+[id$="Con"] > div{transform: translate(100%); transition: all 0.5s ease-in-out;}
+
+#aboutLushCon{background-image: url('../images/bg_aboutLush.png');}
+
+#aboutLushCon .innerCon,
+#ideologyCon .innerCon{width: 90%;}
+
+#aboutLushCon div h3{
+    margin: 0 auto var(--sp1); padding-bottom: 2vh;
+    color: var(--GnS06); border-bottom: 2px solid var(--GnS07);
+}
+#aboutLushCon div > p{color: var(--GnS08);}
+
+#aboutLushCon div li{color: var(--GnS09);}
+
+#aboutLushCon div li strong::before{    
+    margin: 0 auto var(--sp02); background-repeat: no-repeat; background-position: center;
+}
+#aboutLushCon div li:first-child strong::before{background-image: url('../images/ico_animal.svg');}
+#aboutLushCon div li:nth-child(2) strong::before{background-image: url('../images/ico_bathbomb.svg');}
+#aboutLushCon div li:nth-child(3) strong::before{background-image: url('../images/ico_vegan.svg');}
+#aboutLushCon div li:last-child strong::before{background-image: url('../images/ico_customer.svg');}
+
+#productCon{background-image: url('../images/bg_product.png');}
+
+#productCon h2{text-align: right;}
+
+#productCon .innerCon{padding: 12vh 4%;}
+
+#productCon div h3{
+    padding-bottom: 2vh; color: var(--BS06); border-bottom: 2px solid var(--BS07);
+}
+#productCon li > div{max-width: 350px; color: var(--BS08);}
+
+#productCon li > div::before{
+    height: 100%; left: 0; top: 0; transition: all 0.5s ease-in-out;
+}
+#productCon li:first-child:hover > div::before{background-image: url('../images/pro_bath.png');}
+#productCon li:nth-child(2):hover > div::before{background-image: url('../images/pro_shower.png');}
+#productCon li:nth-child(3):hover > div::before{background-image: url('../images/pro_body.png');}
+#productCon li:nth-child(4):hover > div::before{background-image: url('../images/pro_hair.png');}
+#productCon li:nth-child(5):hover > div::before{background-image: url('../images/pro_face.png');}
+#productCon li:nth-child(6):hover > div::before{background-image: url('../images/pro_makeup.png');}
+#productCon li:nth-child(7):hover > div::before{background-image: url('../images/pro_fragrance.png');}
+#productCon li:last-child:hover > div::before{background-image: url('../images/pro_gift.png');}
+
+#productCon li a{
+    line-height: 7vh; background-color: rgba( 0, 74, 128, 0.5); 
+    max-width: 350px; left: 0; bottom: -8vh; z-index: 1;
+}
+#productCon li:hover a{bottom: 0;}
+
+#ideologyCon{background-image: url('../images/bg_landValue.jpg'); padding-top: 12vh;}
+
+#ideologyCon h2{align-self: flex-start; padding-top: 12vh;}
+
+#ideologyCon div h3{
+    padding-bottom: 2vh; color: var(--OS07); border-bottom: 2px solid var(--OS08);
+}
+#ideologyCon div li{max-width: 700px; color: var(--OS09);}
+
+#ideologyCon div li:last-child{padding-top: 5vh;}
+
+#lushHistoryCon{background-image: url('../images/bg_lushHistory.png');}
+
+#lushHistoryCon h2{align-self: flex-start;}
+
+#lushHistoryCon .innerCon > div{
+    border-top: 2px solid var(--BS06); border-bottom: 2px solid var(--BS06);
+}
+#lushHistoryCon .innerCon > div > div{max-width: 700px; color: var(--BS07);}
+
+#lushHistoryCon .innerCon > div > div h3{
+    padding-bottom: 2vh; border-bottom: 2px solid var(--BS07);
+}
+#lushHistoryCon .learnBtn::before{border: 1px solid var(--BS06);}
+
+#lushHistoryCon .learnBtn::after{background: url('../images/btn_arrowBS.png') center / 100% no-repeat;}
+
+#lushHistoryCon .learnBtn{color: var(--BS07);}
+
+#lushHistoryCon div li{background-color: rgba( 0, 74, 128, 0.5);}
+
+#brandPolicyCon{background-image: url('../images/bg_brandPolicy.jpg');}
+
+#brandPolicyCon .innerCon{padding: 12vh 4% 11vh;}
+
+#brandPolicyCon .innerCon > div{padding-right: 5%;}
+
+#brandPolicyCon .innerCon > div h3{
+    color: var(--RS06); padding-bottom: 2vh; border-bottom: 2px solid var(--RS08);
+}
+#brandPolicyCon .innerCon > div p,
+#brandPolicyCon .learnBtn{color: var(--RS08);}
+
+#brandPolicyCon .learnBtn::before{border: 1px solid var(--RS08);}
+
+#brandPolicyCon .learnBtn::after{background: url('../images/btn_arrowRS.png') center / 100% no-repeat;}
+
+#brandPolicyCon .innerCon li{background-color: rgba(153, 0, 78, 0.4); border-radius: 30px;}
+
+#brandPolicyCon .innerCon li strong{margin: 0 auto var(--sp02);}
+
+
+
+
+
+@media screen and (max-width: 767px){
+
+    #productCon li,
+    #ideologyCon div li,
+    #lushHistoryCon .innerCon > div > div,
+    #lushHistoryCon .innerCon > div > div p,
+    #brandPolicyCon .innerCon > div > div,
+    #brandPolicyCon .innerCon > ul{width: 100%;}
+
+    #brandPolicyCon .innerCon > ul{display: block;}
+
+    #aboutLushCon div ul,
+    #brandPolicyCon .innerCon li{margin: 0 auto;}
+
+    #lushHistoryCon div li strong{margin-bottom: var(--sp1);}
+
+    #brandPolicyCon .innerCon > div > div,
+    #brandPolicyCon .innerCon li:not(:last-child){margin-bottom: var(--sp03);}
+
+    #aboutLushCon div li:not(:last-child),
+    #lushHistoryCon .learnBtn,
+    #brandPolicyCon .innerCon > div{margin-bottom: var(--sp05);}
+
+    #lushHistoryCon div li strong,
+    #brandPolicyCon .innerCon li strong{font-size: clamp(26px, 3vh, 30px);}
+
+    [id$="Con"]:not(#indexCon) h2 small,
+    [id$="Con"]:not(#indexCon) h2 span,
+    #aboutLushCon div li strong,
+    #ideologyCon div li > b{font-size: clamp(16px, 1.5vh, 20px);}
+
+    #aboutLushCon div > p,
+    #aboutLushCon div li p,
+    #productCon li p,
+    #productCon li a,
+    #ideologyCon div li p,
+    #lushHistoryCon .innerCon > div > div p,
+    #lushHistoryCon div li p,
+    #brandPolicyCon .innerCon > div p,
+    #brandPolicyCon .innerCon li p{font-size: clamp(14px, 1.3vh, 18px);}
+
+    #aboutLushCon .innerCon > ul::-webkit-scrollbar,
+    #brandPolicyCon .learnBtn::after{display: none;}
+
+    section [id$="Con"] h2,
+    #aboutLushCon .innerCon,
+    #productCon .innerCon > *:not(.innerCon h3),
+    #ideologyCon .innerCon{padding: 0 5%;}
+
+    #productCon li strong{line-height: 1;}
+
+    #brandPolicyCon .innerCon li strong{line-height: 1.2;}
+
+
+    [id$="Con"] div > h3{font-size: clamp(30px, 4vh, 40px);}
+
+    [id$="Con"] > div > p{font-size: clamp(16px, 1.7vh, 24px);}
+    
+    #indexCon h2{font-size: clamp(48px, 7vh, 80px);}
+
+    [id$="Con"]:not(#indexCon) h2 strong{font-size: clamp(36px, 5vh, 48px);}
+
+    #aboutLushCon{padding-top: 12vh;}
+
+    #aboutLushCon h2 strong{max-width: 380px;}
+
+    #aboutLushCon h2 span{max-width: 600px;}
+
+    #aboutLushCon .innerCon,
+    #ideologyCon .innerCon{
+        height: calc(calc(var(--vh, 1vh) * 100) - 23vh);
+        border-radius: 0px 50px 0px 50px;
+    }
+    #aboutLushCon .innerCon{padding: 5vh 7% 2vh;}
+
+    #aboutLushCon div h3{max-width: 700px;}
+
+    #aboutLushCon .innerCon div{margin: 0 auto var(--sp03);}
+
+    #aboutLushCon div > p{max-width: 750px;}
+
+    #aboutLushCon div ul{
+        width: 98%; max-width: 280px; overflow-y: scroll; 
+        height: calc(calc(var(--vh, 1vh) * 100) - 65vh);
+    }
+    #aboutLushCon div li strong::before{width: 20vw; height: 8vh;}
+
+    #aboutLushCon div li p,
+    #brandPolicyCon .innerCon li strong{max-width: 300px;}
+
+    #productCon h2{padding: 0px 13% 0px 5%;}
+
+    #productCon h2 strong,
+    #productCon h2 span{max-width: 500px; margin-left: auto;}
+
+    #productCon div h3{max-width: 700px;  margin: 0 auto var(--sp07);}
+
+    #productCon ul{
+        display: flex; flex-direction: column; align-items: center;
+        overflow-y: scroll; height: 60vh;
+    }
+    #productCon li{max-width: 350px; padding: 2vh 3vh;}
+
+    #productCon li:not(:last-child){border-bottom: 1px solid rgba( 0, 45, 77, 0.7);}
+    
+    #productCon li > div{height: 23vh; padding: 3vh 3%;}
+
+    #productCon li strong{font-size: clamp(22px, 2.2vh, 28px);}
+
+    #productCon li p{max-width: 310px;}
+
+    #ideologyCon h2 strong{max-width: 400px;}
+
+    #ideologyCon h2 span{max-width: 600px;}
+
+    #ideologyCon .innerCon{padding: 5vh 7% 3vh;}
+
+    #ideologyCon div h3{max-width: 700px;}
+
+    #ideologyCon div ul{
+        overflow-y: scroll; height: 65%; -webkit-overflow-scrolling: touch;
+    }
+    #lushHistoryCon h2{padding-top: 20vh;}
+
+    #lushHistoryCon .innerCon{padding: 12vh 4% 5vh;}
+
+    #lushHistoryCon .innerCon > div{
+        height: calc(calc(var(--vh, 1vh) * 100) - 20vh); padding: 5vh 0;
+    }
+    #lushHistoryCon div ol{
+        width: 95%; max-width: 700px; overflow-y: scroll; 
+        height: calc(calc(var(--vh, 1vh) * 100) - 60vh);
+    }
+    #lushHistoryCon div li{border-radius: 0 30px 0 30px; padding: 2vh 5vh 3vh;}
+
+    #brandPolicyCon h2 strong,
+    #brandPolicyCon h2 span{max-width: 500px;}
+
+    #brandPolicyCon .innerCon > div h3,
+    #brandPolicyCon .innerCon > div p{max-width: 700px;}
+
+    #brandPolicyCon .innerCon > ul{
+        height: calc(calc(var(--vh, 1vh) * 100) - 50vh);
+        overflow-y: scroll; overflow-x: hidden;
+    }
+    #brandPolicyCon .innerCon li{
+        width: 90%; max-width: 400px; padding: 2.5vh 2.5%;
+    }
+
+    #brandPolicyCon .innerCon li:not(:first-child, :nth-child(2), :last-child) strong{max-width: 200px;}
+
+    #brandPolicyCon .innerCon li p{ max-width: 300px; margin: 0 auto;}
+}
+
+/* mobile tablet */
+@media screen and (max-width: 1279px){
+
+
+
+    
+}
+
+@media screen and (min-width: 768px) and (max-width: 1279px){
+
+    #lushHistoryCon div li strong{margin-bottom: var(--sp01);}
+    
+    #aboutLushCon div > p,
+    :is(#aboutLushCon, #ideologyCon, #lushHistoryCon) div li p,
+    #productCon li :is(p, a),
+    #lushHistoryCon .innerCon > div > div p,
+    #brandPolicyCon .innerCon > div p,
+    #brandPolicyCon .innerCon li p{font-size: clamp(16px, 1.5vh, 20px);}
+
+    #aboutLushCon .innerCon > ul::-webkit-scrollbar{display: none;}
+
+    section [id$="Con"] h2,
+    #aboutLushCon .innerCon,
+    #productCon .innerCon > *:not(.innerCon h3),
+    #ideologyCon .innerCon{padding: 0 5%;}
+
+    #productCon li strong{line-height: 1;}
+    
+    #indexCon h2{font-size: clamp(80px, 10vh, 104px);}
+
+    [id$="Con"]:not(#indexCon) h2 strong{font-size: clamp(56px, 8vh, 76px);}
+    
+    #aboutLushCon{padding-top: 11vh;}
+
+    #aboutLushCon h2 strong{max-width: 700px;}
+
+    #aboutLushCon .innerCon,
+    #ideologyCon .innerCon{
+        height: calc(calc(var(--vh, 1vh) * 100) - 20vh);
+        border-radius: 0px 130px 0px 130px;
+    }
+    #aboutLushCon .innerCon{padding: 3vh 7% 3vh; overflow: hidden;}
+
+    #aboutLushCon div ul{
+        width: 98%; gap: 7%;
+        overflow-x: scroll; overflow-y: hidden; flex-wrap: nowrap;
+    }
+    #aboutLushCon div li{flex: 0 0 270px;}
+
+    #aboutLushCon div li strong::before{width: 10vw;}
+
+    #productCon h2{padding: 0px 7%;}
+
+    #productCon ul{max-width: 1180px;}
+
+    #productCon li > div{height: 100%;}
+
+    #productCon li strong{font-size: clamp(26px, 3vh, 30px);}
+
+    #ideologyCon h2 strong{max-width: 750px;}
+
+    #ideologyCon .innerCon{padding: 5vh 7% 3vh;}
+
+    #ideologyCon div ul{overflow-y: scroll; height: 65%;}
+
+    #ideologyCon div li > b{font-size: clamp(18px, 2vh, 28px);}
+
+    #lushHistoryCon .innerCon{padding: 12vh 5% 10vh;}
+
+    #lushHistoryCon div ol{width: 57%;}
+
+    #lushHistoryCon div li{padding: 2vh 3vh 3vh;}
+
+    #brandPolicyCon h2 strong{max-width: 780px;}
+
+    #brandPolicyCon .innerCon > div{margin-bottom: var(--sp04);}
+
+    #brandPolicyCon .innerCon > div > div{width: 72%;}
+
+    #brandPolicyCon .innerCon li{width: 38%; max-width: 380px; padding: 2.5vh 2.5%;}
+
+    #brandPolicyCon .innerCon li strong{font-size: clamp(30px, 4vh, 40px); max-width: 200px;}
+
+    #brandPolicyCon .innerCon li:not(:first-child, :nth-child(2), :last-child) strong{max-width: 160px;}
+    
+    #brandPolicyCon .innerCon li p{max-width: 280px;}
+}
+
+/* descktop tablet */
+@media screen and (min-width: 768px){
+
+    #productCon ul{display: flex; justify-content: center;}
+
+    #brandPolicyCon .innerCon li p{margin: 0 auto;}
+
+    [id$="Con"] > div > p,
+    [id$="Con"]:not(#indexCon) h2 small,
+    [id$="Con"]:not(#indexCon) h2 span,
+    #aboutLushCon div li strong{font-size: clamp(18px, 2vh, 24px);}
+
+    [id$="Con"] div > h3{font-size: clamp(56px, 8vh, 76px);}
+    
+    #indexCon h2{font-size: clamp(96px, 12vh, 128px);}
+
+    #aboutLushCon div h3,
+    #aboutLushCon div > p{max-width: 800px;}
+
+    #aboutLushCon .innerCon div{margin: 0 auto var(--sp05);}
+
+    #aboutLushCon div ul{display: flex;}
+
+    #aboutLushCon div li strong::before{height: 9vh;}
+
+    #aboutLushCon div li p{max-width: 280px;}
+
+    #productCon div h3{max-width: 800px; margin: 0 auto var(--sp08);}
+
+    #productCon ul{flex-wrap: wrap;}
+
+    #productCon li{width: 25%; max-width: 378.5px;}
+
+    #productCon :is(li:first-child, li:nth-child(2), li:nth-child(3), li:nth-child(4)){
+        padding: 0vh 1vh 2vh; border-bottom: 1px solid rgba( 0, 45, 77, 0.7);
+    }
+    #productCon :is(li:nth-child(5), li:nth-child(6), li:nth-child(7), li:last-child){padding: 1.5vh 1vh 1vh;}
+    
+    #productCon li:not(:nth-child(4n+1)){border-left: 1px solid rgba( 0, 45, 77, 0.7);}
+
+    #productCon li > div{padding: 1vh 3%;}
+
+    #ideologyCon div h3{max-width: 1160px;}
+
+    #ideologyCon div ul{display: flex; justify-content: space-between;}
+
+    #ideologyCon div li{width: 47%;}
+
+    #lushHistoryCon h2{padding-top: 18vh;}
+
+    #lushHistoryCon .innerCon > div{
+        display: flex; justify-content: space-between; align-items: center; padding: 3vh 0;
+    }
+    #lushHistoryCon .innerCon > div > div{width: 40%;}
+
+    #lushHistoryCon .innerCon > div > div p{width: 70%;}
+
+    #lushHistoryCon div ol{max-width: 860px;}
+
+    #lushHistoryCon div li{border-radius: 0 50px 0 50px;}
+
+    #lushHistoryCon div li strong{font-size: clamp(30px, 4vh, 40px);}
+
+    #brandPolicyCon .innerCon > div{
+        display: flex; justify-content: space-between; align-items: flex-end;
+    }
+    #brandPolicyCon .innerCon > div h3,
+    #brandPolicyCon .innerCon > div p{max-width: 800px;}
+
+    #brandPolicyCon .innerCon > ul{
+        display: flex; flex-wrap: nowrap; gap: 3%; width: 98%; overflow-x: scroll; overflow-y: hidden;
+    }
+    #brandPolicyCon .innerCon li{flex: 0 0 auto; align-content: center;}
+}
+
+@media screen and (min-width: 1280px){
+
+    #productCon,
+    #ideologyCon{overflow: hidden;}
+
+    #lushHistoryCon div li strong{margin-bottom: var(--sp1);}
+
+    #brandPolicyCon .innerCon > div{margin-bottom: var(--sp05);}
+
+    #productCon li a,
+    #brandPolicyCon .innerCon li p{font-size: clamp(18px, 2vh, 24px);}
+
+    #aboutLushCon div > p,
+    :is(#aboutLushCon, #ideologyCon, #lushHistoryCon) div li p,
+    #lushHistoryCon .innerCon > div > div p,
+    #brandPolicyCon .innerCon > div p{font-size: clamp(16px, 1.7vh, 24px);}
+
+    section [id$="Con"] h2,
+    #aboutLushCon .innerCon,
+    #productCon .innerCon > *:not(.innerCon h3),
+    #ideologyCon .innerCon{max-width: 1720px; padding: 0 3%;}
+    
+    #indexCon h2{font-size: clamp(96px, 12vh, 128px);}
+
+    [id$="Con"]:not(#indexCon) h2 strong{font-size: clamp(80px, 10vh, 104px);}
+
+    #aboutLushCon{padding-top: 12vh;}
+
+    #aboutLushCon h2 strong{max-width: 750px;}
+
+    #aboutLushCon .innerCon,
+    #ideologyCon .innerCon{
+        height: calc(calc(var(--vh, 1vh) * 100) - 22vh);
+        border-radius: 0px 150px 0px 150px; padding: 5vh 7% 2vh;
+    }
+
+    #aboutLushCon div ul{gap: 3%; justify-content: space-around;}
+
+    #aboutLushCon div li strong::before{width: 5vw;}
+
+    #productCon h2{padding: 0px 5%;}
+    
+    #productCon li > div{height: 23vh;}
+    
+    #productCon li strong{font-size: clamp(36px, 5vh, 48px);}
+    
+    #productCon li p{font-size: clamp(16px, 1.5vh, 20px);}
+    
+    #ideologyCon h2 strong{max-width: 860px;}
+
+    #ideologyCon div ul{overflow-y: auto;}
+
+    #ideologyCon div li > b{font-size: clamp(22px, 2.2vh, 28px);}
+
+    #lushHistoryCon .innerCon{padding: 13vh 4% 10vh;}
+    
+    #lushHistoryCon div ol{width: 50%;}
+
+    #lushHistoryCon div li{padding: 2vh 8vh 3vh 8vh;}
+
+    #brandPolicyCon h2 strong{max-width: 1100px;}
+
+    #brandPolicyCon .innerCon li{width: 30%; max-width: 400px; padding: 3vh 2.5%;}
+    
+    #brandPolicyCon .innerCon li strong{font-size: clamp(36px, 5vh, 48px); max-width: 300px;}
+
+    #brandPolicyCon .innerCon li:not(:first-child, :nth-child(2), :last-child) strong{max-width: 200px;}
+    
+    #brandPolicyCon .innerCon li p{max-width: 300px;}
+}
