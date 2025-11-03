@@ -6,6 +6,7 @@ $(document).ready(function(){
     fullPageScroll();
     // touchInner();
     addRemove();
+    // touchTrigger();
 });
 
 
@@ -308,3 +309,9 @@ function setFullPageHeight(){
 }
 window.addEventListener('resize', setFullPageHeight);
 window.addEventListener('load', setFullPageHeight);
+
+// function touchTrigger(){
+//     $("#aboutLushCon .innerCon ul").on("touchstart", function(){
+//         $("#aboutLushCon .innerCon > div > p").addClass('active');
+//     });
+// }
